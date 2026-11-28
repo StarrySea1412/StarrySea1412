@@ -7,13 +7,14 @@
 
 ## 造物手记 · 系列
 
-把「Agent 是怎么干活的」一件件拆开看——**22 册 VOL + 4 部手册 + 4 个番外**，全部零依赖中文单页、可玩可重放：[全系列目录 →](https://starrysea1412.github.io/makers-notebook/)
+把「Agent 是怎么干活的」一件件拆开看——**25 册 VOL + 4 部手册 + 4 个番外**，全部零依赖中文单页、可玩可重放：[全系列目录 →](https://starrysea1412.github.io/makers-notebook/)
 
 | 最近三册 | 解剖的标本 |
 | --- | --- |
-| [VOL.19 服务器收到了吗](https://starrysea1412.github.io/backend-receipt/) | 端口→受理→PostgreSQL 并发→worker 接管 · 20→1 并发插入实测 |
-| [VOL.18 给 RAG 装一条证据链](https://starrysea1412.github.io/rag-evidence-chain/) | 315 行混合检索 · 32 个测试 · 词法分逐位对拍 |
-| [VOL.17 把危险关进笼子](https://starrysea1412.github.io/agent-sandbox/) | 执行边界三件套 471 行 · 17 个测试 |
+| [VOL.25 给模型掐秒表](https://starrysea1412.github.io/token-speedometer/) | token/s 三个口径 · 15,287 行网关日志实算 · 逐 chunk 时间线重放 |
+| [VOL.24 把流程接上工具](https://starrysea1412.github.io/vol24-skill-mcp/) | Skill/MCP/CLI 三条路 · 技能加载与工具契约 |
+| [VOL.23 别人家的造物：Linger](https://starrysea1412.github.io/vol23-linger/) | 拆一台本地个人 Agent · PolyStrata 专家放置 |
+| [VOL.22 借来的状态机](https://starrysea1412.github.io/agent-borrowed-states/) | Easel 接入 OpenClaw 五起事故 · 台账式复盘 |
 
 手册部：[相机](https://starrysea1412.github.io/camera-primer/) · [镜头](https://starrysea1412.github.io/lens-primer/) · [网络](https://starrysea1412.github.io/network-primer/) · [K8s](https://starrysea1412.github.io/k8s-primer/)
 
