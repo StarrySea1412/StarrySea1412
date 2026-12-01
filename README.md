@@ -7,10 +7,11 @@
 
 ## 造物手记 · 系列
 
-把「Agent 是怎么干活的」一件件拆开看——**26 册 VOL + 4 部手册 + 4 个番外**，全部零依赖中文单页、可玩可重放：[全系列目录 →](https://starrysea1412.github.io/makers-notebook/)
+把「Agent 是怎么干活的」一件件拆开看——**27 册 VOL + 4 部手册 + 4 个番外**，全部零依赖中文单页、可玩可重放：[全系列目录 →](https://starrysea1412.github.io/makers-notebook/)
 
-| 最近三册 | 解剖的标本 |
+| 最近五册 | 解剖的标本 |
 | --- | --- |
+| [VOL.27 把规矩写进仓库](https://starrysea1412.github.io/agent-workguide/) | AGENTS.md 撰写 · 读取路径与作用域 · 字节预算 · 绿红绿验收与模板 |
 | [VOL.26 三条分支各自长大](https://starrysea1412.github.io/branch-confluence/) | 真实三线合并走查 · 15 个冲突归属拍板 · diff3 逐行真算 |
 | [VOL.25 给模型掐秒表](https://starrysea1412.github.io/token-speedometer/) | token/s 三个口径 · 15,287 行网关日志实算 · 逐 chunk 时间线重放 |
 | [VOL.24 把流程接上工具](https://starrysea1412.github.io/vol24-skill-mcp/) | Skill/MCP/CLI 三条路 · 技能加载与工具契约 |
