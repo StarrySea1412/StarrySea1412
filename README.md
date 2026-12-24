@@ -7,15 +7,21 @@
 
 ## 造物手记 · 系列
 
-把「Agent 是怎么干活的」一件件拆开看——**27 册 VOL + 4 部手册 + 4 个番外**，全部零依赖中文单页、可玩可重放：[全系列目录 →](https://starrysea1412.github.io/makers-notebook/)
+**38 册 VOL + 4 部手册 + 4 个番外**　[全系列目录 →](https://starrysea1412.github.io/makers-notebook/)
 
-| 最近五册 | 解剖的标本 |
+### [从 Chat 到 Agent 自迭代 · VOL.28–38](https://starrysea1412.github.io/makers-notebook/agent/)
+
+拿两条模拟告警做 11 个实验。先让模型查两次同名工具，再试试断网、重复审批和节点掉线，最后把一次失败变成下一版的考题。
+
+[从头开始](https://starrysea1412.github.io/makers-notebook/agent/28.html) · [第 65 个工具去哪儿了？](https://starrysea1412.github.io/makers-notebook/agent/31.html) · [浏览器关了，任务还在吗？](https://starrysea1412.github.io/makers-notebook/agent/33.html)
+
+| 最近五册 | 动手试一试 |
 | --- | --- |
-| [VOL.27 把规矩写进仓库](https://starrysea1412.github.io/agent-workguide/) | AGENTS.md 撰写 · 读取路径与作用域 · 字节预算 · 绿红绿验收与模板 |
-| [VOL.26 三条分支各自长大](https://starrysea1412.github.io/branch-confluence/) | 真实三线合并走查 · 15 个冲突归属拍板 · diff3 逐行真算 |
-| [VOL.25 给模型掐秒表](https://starrysea1412.github.io/token-speedometer/) | token/s 三个口径 · 15,287 行网关日志实算 · 逐 chunk 时间线重放 |
-| [VOL.24 把流程接上工具](https://starrysea1412.github.io/vol24-skill-mcp/) | Skill/MCP/CLI 三条路 · 技能加载与工具契约 |
-| [VOL.23 别人家的造物：Linger](https://starrysea1412.github.io/vol23-linger/) | 拆一台本地个人 Agent · PolyStrata 专家放置 |
+| [VOL.38 Agent 改了自己，凭什么说更好了？](https://starrysea1412.github.io/makers-notebook/agent/38.html) | 对照多代候选，识别只对旧题有效的改动 |
+| [VOL.37 把昨天的事故变成明天的考题](https://starrysea1412.github.io/makers-notebook/agent/37.html) | 失败回放、独立留出集、版本对照 |
+| [VOL.36 这十分钟，到底在等谁？](https://starrysea1412.github.io/makers-notebook/agent/36.html) | 沿调用轨迹拆开耗时，避免重复计算并行区间 |
+| [VOL.35 两台机器，谁有权结束这次任务？](https://starrysea1412.github.io/makers-notebook/agent/35.html) | 租约到期、节点接管和外部回执核对 |
+| [VOL.34 手机上点了批准，电脑能接着做吗？](https://starrysea1412.github.io/makers-notebook/agent/34.html) | IM 会话、人工审批和重复投递 |
 
 手册部：[相机](https://starrysea1412.github.io/camera-primer/) · [镜头](https://starrysea1412.github.io/lens-primer/) · [网络](https://starrysea1412.github.io/network-primer/) · [K8s](https://starrysea1412.github.io/k8s-primer/)
 
@@ -24,7 +30,7 @@
 ## 代表项目
 
 - **[Hermes Agent Workbench](https://github.com/StarrySea1412/hermes-agent-workbench)** — 基于 Hermes 的本地 Agent 工作台，整合会话、工具调用与文档操作，为特定受控工具提供审批、取消与超时处理。
-- **[Easel · 二次开发](https://github.com/StarrySea1412/Easel)** — 基于 [ZJU-REAL/Easel](https://github.com/ZJU-REAL/Easel)，个人改动聚焦执行回执、会话状态隔离与网关恢复；保留 Apache-2.0 上游署名。
+- **[Easel · 二次开发手记](https://starrysea1412.github.io/agent-borrowed-states/)** — 基于 [ZJU-REAL/Easel](https://github.com/ZJU-REAL/Easel)，个人改动聚焦执行回执、会话状态隔离与网关恢复；保留 Apache-2.0 上游署名。
 - **[Hermes Watch](https://github.com/StarrySea1412/hermes-watch)** — 服务器巡检与运维工作台，串联采集、规则、告警、拨测与受控执行，模型可补充诊断说明。
 - **[SmartGalleryAI](https://github.com/StarrySea1412/SmartGalleryAI)** — 本地图片管理与 OCR 全文搜索 MVP，包含扫描去重、缩略图生成与分析状态管理。
 
